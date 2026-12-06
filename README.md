@@ -35,6 +35,7 @@ To strengthen Data Structures & Algorithms and prepare for technical interviews.
 | [0042-trapping-rain-water](https://github.com/maruthipratap/Leetcode/tree/master/0042-trapping-rain-water) |
 | [0049-group-anagrams](https://github.com/maruthipratap/Leetcode/tree/master/0049-group-anagrams) |
 | [0055-jump-game](https://github.com/maruthipratap/Leetcode/tree/master/0055-jump-game) |
+| [0056-merge-intervals](https://github.com/maruthipratap/Leetcode/tree/master/0056-merge-intervals) |
 | [0066-plus-one](https://github.com/maruthipratap/Leetcode/tree/master/0066-plus-one) |
 | [0073-set-matrix-zeroes](https://github.com/maruthipratap/Leetcode/tree/master/0073-set-matrix-zeroes) |
 | [0075-sort-colors](https://github.com/maruthipratap/Leetcode/tree/master/0075-sort-colors) |
@@ -127,6 +128,7 @@ To strengthen Data Structures & Algorithms and prepare for technical interviews.
 | [0015-3sum](https://github.com/maruthipratap/Leetcode/tree/master/0015-3sum) |
 | [0018-4sum](https://github.com/maruthipratap/Leetcode/tree/master/0018-4sum) |
 | [0049-group-anagrams](https://github.com/maruthipratap/Leetcode/tree/master/0049-group-anagrams) |
+| [0056-merge-intervals](https://github.com/maruthipratap/Leetcode/tree/master/0056-merge-intervals) |
 | [0075-sort-colors](https://github.com/maruthipratap/Leetcode/tree/master/0075-sort-colors) |
 | [0169-majority-element](https://github.com/maruthipratap/Leetcode/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/maruthipratap/Leetcode/tree/master/0217-contains-duplicate) |
@@ -579,6 +581,7 @@ To strengthen Data Structures & Algorithms and prepare for technical interviews.
 ## Quicksort
 |  |
 | ------- |
+| [0056-merge-intervals](https://github.com/maruthipratap/Leetcode/tree/master/0056-merge-intervals) |
 | [0075-sort-colors](https://github.com/maruthipratap/Leetcode/tree/master/0075-sort-colors) |
 ## Bubble Sort
 |  |
