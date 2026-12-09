@@ -26,6 +26,7 @@ To strengthen Data Structures & Algorithms and prepare for technical interviews.
 | [0011-container-with-most-water](https://github.com/maruthipratap/Leetcode/tree/master/0011-container-with-most-water) |
 | [0014-longest-common-prefix](https://github.com/maruthipratap/Leetcode/tree/master/0014-longest-common-prefix) |
 | [0015-3sum](https://github.com/maruthipratap/Leetcode/tree/master/0015-3sum) |
+| [0016-3sum-closest](https://github.com/maruthipratap/Leetcode/tree/master/0016-3sum-closest) |
 | [0018-4sum](https://github.com/maruthipratap/Leetcode/tree/master/0018-4sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/maruthipratap/Leetcode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/maruthipratap/Leetcode/tree/master/0027-remove-element) |
@@ -127,6 +128,7 @@ To strengthen Data Structures & Algorithms and prepare for technical interviews.
 |  |
 | ------- |
 | [0015-3sum](https://github.com/maruthipratap/Leetcode/tree/master/0015-3sum) |
+| [0016-3sum-closest](https://github.com/maruthipratap/Leetcode/tree/master/0016-3sum-closest) |
 | [0018-4sum](https://github.com/maruthipratap/Leetcode/tree/master/0018-4sum) |
 | [0049-group-anagrams](https://github.com/maruthipratap/Leetcode/tree/master/0049-group-anagrams) |
 | [0056-merge-intervals](https://github.com/maruthipratap/Leetcode/tree/master/0056-merge-intervals) |
@@ -322,6 +324,7 @@ To strengthen Data Structures & Algorithms and prepare for technical interviews.
 | [0005-longest-palindromic-substring](https://github.com/maruthipratap/Leetcode/tree/master/0005-longest-palindromic-substring) |
 | [0011-container-with-most-water](https://github.com/maruthipratap/Leetcode/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/maruthipratap/Leetcode/tree/master/0015-3sum) |
+| [0016-3sum-closest](https://github.com/maruthipratap/Leetcode/tree/master/0016-3sum-closest) |
 | [0018-4sum](https://github.com/maruthipratap/Leetcode/tree/master/0018-4sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/maruthipratap/Leetcode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/maruthipratap/Leetcode/tree/master/0027-remove-element) |
