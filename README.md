@@ -40,6 +40,7 @@ To strengthen Data Structures & Algorithms and prepare for technical interviews.
 | [0066-plus-one](https://github.com/maruthipratap/Leetcode/tree/master/0066-plus-one) |
 | [0073-set-matrix-zeroes](https://github.com/maruthipratap/Leetcode/tree/master/0073-set-matrix-zeroes) |
 | [0075-sort-colors](https://github.com/maruthipratap/Leetcode/tree/master/0075-sort-colors) |
+| [0108-convert-sorted-array-to-binary-search-tree](https://github.com/maruthipratap/Leetcode/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0118-pascals-triangle](https://github.com/maruthipratap/Leetcode/tree/master/0118-pascals-triangle) |
 | [0136-single-number](https://github.com/maruthipratap/Leetcode/tree/master/0136-single-number) |
 | [0152-maximum-product-subarray](https://github.com/maruthipratap/Leetcode/tree/master/0152-maximum-product-subarray) |
@@ -452,6 +453,7 @@ To strengthen Data Structures & Algorithms and prepare for technical interviews.
 | [0094-binary-tree-inorder-traversal](https://github.com/maruthipratap/Leetcode/tree/master/0094-binary-tree-inorder-traversal) |
 | [0103-binary-tree-zigzag-level-order-traversal](https://github.com/maruthipratap/Leetcode/tree/master/0103-binary-tree-zigzag-level-order-traversal) |
 | [0107-binary-tree-level-order-traversal-ii](https://github.com/maruthipratap/Leetcode/tree/master/0107-binary-tree-level-order-traversal-ii) |
+| [0108-convert-sorted-array-to-binary-search-tree](https://github.com/maruthipratap/Leetcode/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0111-minimum-depth-of-binary-tree](https://github.com/maruthipratap/Leetcode/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0112-path-sum](https://github.com/maruthipratap/Leetcode/tree/master/0112-path-sum) |
 | [0129-sum-root-to-leaf-numbers](https://github.com/maruthipratap/Leetcode/tree/master/0129-sum-root-to-leaf-numbers) |
@@ -468,6 +470,7 @@ To strengthen Data Structures & Algorithms and prepare for technical interviews.
 | [0094-binary-tree-inorder-traversal](https://github.com/maruthipratap/Leetcode/tree/master/0094-binary-tree-inorder-traversal) |
 | [0103-binary-tree-zigzag-level-order-traversal](https://github.com/maruthipratap/Leetcode/tree/master/0103-binary-tree-zigzag-level-order-traversal) |
 | [0107-binary-tree-level-order-traversal-ii](https://github.com/maruthipratap/Leetcode/tree/master/0107-binary-tree-level-order-traversal-ii) |
+| [0108-convert-sorted-array-to-binary-search-tree](https://github.com/maruthipratap/Leetcode/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0111-minimum-depth-of-binary-tree](https://github.com/maruthipratap/Leetcode/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0112-path-sum](https://github.com/maruthipratap/Leetcode/tree/master/0112-path-sum) |
 | [0129-sum-root-to-leaf-numbers](https://github.com/maruthipratap/Leetcode/tree/master/0129-sum-root-to-leaf-numbers) |
@@ -508,6 +511,7 @@ To strengthen Data Structures & Algorithms and prepare for technical interviews.
 ## Binary Search Tree
 |  |
 | ------- |
+| [0108-convert-sorted-array-to-binary-search-tree](https://github.com/maruthipratap/Leetcode/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/maruthipratap/Leetcode/tree/master/0230-kth-smallest-element-in-a-bst) |
 ## Bit Manipulation
 |  |
@@ -528,6 +532,7 @@ To strengthen Data Structures & Algorithms and prepare for technical interviews.
 |  |
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/maruthipratap/Leetcode/tree/master/0004-median-of-two-sorted-arrays) |
+| [0108-convert-sorted-array-to-binary-search-tree](https://github.com/maruthipratap/Leetcode/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0169-majority-element](https://github.com/maruthipratap/Leetcode/tree/master/0169-majority-element) |
 | [0191-number-of-1-bits](https://github.com/maruthipratap/Leetcode/tree/master/0191-number-of-1-bits) |
 ## Linked List
