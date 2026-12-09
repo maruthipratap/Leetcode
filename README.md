@@ -42,6 +42,7 @@ To strengthen Data Structures & Algorithms and prepare for technical interviews.
 | [0075-sort-colors](https://github.com/maruthipratap/Leetcode/tree/master/0075-sort-colors) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/maruthipratap/Leetcode/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0118-pascals-triangle](https://github.com/maruthipratap/Leetcode/tree/master/0118-pascals-triangle) |
+| [0119-pascals-triangle-ii](https://github.com/maruthipratap/Leetcode/tree/master/0119-pascals-triangle-ii) |
 | [0136-single-number](https://github.com/maruthipratap/Leetcode/tree/master/0136-single-number) |
 | [0152-maximum-product-subarray](https://github.com/maruthipratap/Leetcode/tree/master/0152-maximum-product-subarray) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/maruthipratap/Leetcode/tree/master/0153-find-minimum-in-rotated-sorted-array) |
@@ -223,6 +224,7 @@ To strengthen Data Structures & Algorithms and prepare for technical interviews.
 | [0055-jump-game](https://github.com/maruthipratap/Leetcode/tree/master/0055-jump-game) |
 | [0070-climbing-stairs](https://github.com/maruthipratap/Leetcode/tree/master/0070-climbing-stairs) |
 | [0118-pascals-triangle](https://github.com/maruthipratap/Leetcode/tree/master/0118-pascals-triangle) |
+| [0119-pascals-triangle-ii](https://github.com/maruthipratap/Leetcode/tree/master/0119-pascals-triangle-ii) |
 | [0152-maximum-product-subarray](https://github.com/maruthipratap/Leetcode/tree/master/0152-maximum-product-subarray) |
 | [0198-house-robber](https://github.com/maruthipratap/Leetcode/tree/master/0198-house-robber) |
 | [0338-counting-bits](https://github.com/maruthipratap/Leetcode/tree/master/0338-counting-bits) |
