@@ -94,6 +94,7 @@ To strengthen Data Structures & Algorithms and prepare for technical interviews.
 | [2567-minimum-score-by-changing-two-elements](https://github.com/maruthipratap/Leetcode/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2574-left-and-right-sum-differences](https://github.com/maruthipratap/Leetcode/tree/master/2574-left-and-right-sum-differences) |
 | [3039-apply-operations-to-make-string-empty](https://github.com/maruthipratap/Leetcode/tree/master/3039-apply-operations-to-make-string-empty) |
+| [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/maruthipratap/Leetcode/tree/master/3105-longest-strictly-increasing-or-strictly-decreasing-subarray) |
 | [3300-minimum-element-after-replacement-with-digit-sum](https://github.com/maruthipratap/Leetcode/tree/master/3300-minimum-element-after-replacement-with-digit-sum) |
 | [3364-minimum-positive-sum-subarray](https://github.com/maruthipratap/Leetcode/tree/master/3364-minimum-positive-sum-subarray) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/maruthipratap/Leetcode/tree/master/3411-maximum-subarray-with-equal-products) |
