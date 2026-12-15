@@ -84,6 +84,7 @@ To strengthen Data Structures & Algorithms and prepare for technical interviews.
 | [1929-concatenation-of-array](https://github.com/maruthipratap/Leetcode/tree/master/1929-concatenation-of-array) |
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/maruthipratap/Leetcode/tree/master/1967-number-of-strings-that-appear-as-substrings-in-word) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/maruthipratap/Leetcode/tree/master/1979-find-greatest-common-divisor-of-array) |
+| [1992-find-all-groups-of-farmland](https://github.com/maruthipratap/Leetcode/tree/master/1992-find-all-groups-of-farmland) |
 | [2109-adding-spaces-to-a-string](https://github.com/maruthipratap/Leetcode/tree/master/2109-adding-spaces-to-a-string) |
 | [2161-partition-array-according-to-given-pivot](https://github.com/maruthipratap/Leetcode/tree/master/2161-partition-array-according-to-given-pivot) |
 | [2196-create-binary-tree-from-descriptions](https://github.com/maruthipratap/Leetcode/tree/master/2196-create-binary-tree-from-descriptions) |
@@ -309,6 +310,7 @@ To strengthen Data Structures & Algorithms and prepare for technical interviews.
 | ------- |
 | [0073-set-matrix-zeroes](https://github.com/maruthipratap/Leetcode/tree/master/0073-set-matrix-zeroes) |
 | [1260-shift-2d-grid](https://github.com/maruthipratap/Leetcode/tree/master/1260-shift-2d-grid) |
+| [1992-find-all-groups-of-farmland](https://github.com/maruthipratap/Leetcode/tree/master/1992-find-all-groups-of-farmland) |
 ## Trie
 |  |
 | ------- |
@@ -502,6 +504,7 @@ To strengthen Data Structures & Algorithms and prepare for technical interviews.
 | [0111-minimum-depth-of-binary-tree](https://github.com/maruthipratap/Leetcode/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0112-path-sum](https://github.com/maruthipratap/Leetcode/tree/master/0112-path-sum) |
 | [0199-binary-tree-right-side-view](https://github.com/maruthipratap/Leetcode/tree/master/0199-binary-tree-right-side-view) |
+| [1992-find-all-groups-of-farmland](https://github.com/maruthipratap/Leetcode/tree/master/1992-find-all-groups-of-farmland) |
 | [2685-count-the-number-of-complete-components](https://github.com/maruthipratap/Leetcode/tree/master/2685-count-the-number-of-complete-components) |
 ## Depth-First Search
 |  |
@@ -514,6 +517,7 @@ To strengthen Data Structures & Algorithms and prepare for technical interviews.
 | [0230-kth-smallest-element-in-a-bst](https://github.com/maruthipratap/Leetcode/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0257-binary-tree-paths](https://github.com/maruthipratap/Leetcode/tree/master/0257-binary-tree-paths) |
 | [0872-leaf-similar-trees](https://github.com/maruthipratap/Leetcode/tree/master/0872-leaf-similar-trees) |
+| [1992-find-all-groups-of-farmland](https://github.com/maruthipratap/Leetcode/tree/master/1992-find-all-groups-of-farmland) |
 | [2331-evaluate-boolean-binary-tree](https://github.com/maruthipratap/Leetcode/tree/master/2331-evaluate-boolean-binary-tree) |
 | [2685-count-the-number-of-complete-components](https://github.com/maruthipratap/Leetcode/tree/master/2685-count-the-number-of-complete-components) |
 ## Game Theory
