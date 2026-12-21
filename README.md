@@ -105,6 +105,7 @@ To strengthen Data Structures & Algorithms and prepare for technical interviews.
 | [3635-earliest-finish-time-for-land-and-water-rides-ii](https://github.com/maruthipratap/Leetcode/tree/master/3635-earliest-finish-time-for-land-and-water-rides-ii) |
 | [3689-maximum-total-subarray-value-i](https://github.com/maruthipratap/Leetcode/tree/master/3689-maximum-total-subarray-value-i) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/maruthipratap/Leetcode/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
+| [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/maruthipratap/Leetcode/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/maruthipratap/Leetcode/tree/master/3946-maximum-number-of-items-from-sale-i) |
 ## Hash Table
 |  |
@@ -420,6 +421,7 @@ To strengthen Data Structures & Algorithms and prepare for technical interviews.
 | [1952-three-divisors](https://github.com/maruthipratap/Leetcode/tree/master/1952-three-divisors) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/maruthipratap/Leetcode/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3751-total-waviness-of-numbers-in-range-i](https://github.com/maruthipratap/Leetcode/tree/master/3751-total-waviness-of-numbers-in-range-i) |
+| [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/maruthipratap/Leetcode/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 ## Stack
 |  |
 | ------- |
